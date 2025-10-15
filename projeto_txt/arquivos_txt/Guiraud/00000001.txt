@@ -1,0 +1,12 @@
+
+PASCAL
+PC
+2081
+G83
+1980
+PASCAL
+Dep Mod
+P
+Ran
+Sect Shelf Tray Item
+2 01 19 22 14 009
